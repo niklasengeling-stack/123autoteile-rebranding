@@ -857,29 +857,86 @@ section { padding: 88px 0; }
 
 .footer-newsletter {
   border-bottom: 1px solid rgba(255,255,255,0.1);
-  padding: 30px 0;
+  padding: 30px 32px;
 }
-.footer-newsletter__inner {
+.footer-newsletter__card {
   max-width: var(--container);
   margin: 0 auto;
-  padding: 0 32px;
+  padding: 24px 28px;
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: var(--radius-lg);
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 24px;
   flex-wrap: wrap;
 }
-.footer-newsletter h4 { margin: 0 0 4px; color: white; }
-.footer-newsletter p { margin: 0; color: rgba(255,255,255,0.6); font-size: 0.9rem; }
-.footer-newsletter .newsletter-form { margin: 0; max-width: 380px; }
-.footer-newsletter .newsletter-form input[type="email"] { padding: 11px 16px; font-size: 0.9rem; }
-.footer-newsletter .newsletter-form button { padding: 11px 22px; font-size: 0.9rem; }
-.footer-newsletter .newsletter-success { margin-top: 10px; text-align: right; }
+.footer-newsletter__text { display: flex; align-items: center; gap: 12px; }
+.footer-newsletter__icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, var(--orange), var(--orange-light));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  color: white;
+}
+.footer-newsletter__icon svg { width: 20px; height: 20px; }
+.footer-newsletter h4 { margin: 0 0 2px; color: white; }
+.footer-newsletter p { margin: 0; color: rgba(255,255,255,0.6); font-size: 0.88rem; }
+
+.footer-newsletter__form-wrap { flex: 0 1 320px; min-width: 240px; }
+.newsletter-form--pill {
+  display: flex;
+  margin: 0;
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.15);
+  border-radius: var(--radius-pill);
+  padding: 4px;
+}
+.newsletter-form--pill input[type="email"] {
+  border: none;
+  background: transparent;
+  flex: 1;
+  padding: 9px 14px;
+  color: white;
+  font-size: 0.85rem;
+  min-width: 0;
+}
+.newsletter-form--pill input[type="email"]::placeholder { color: rgba(255,255,255,0.5); }
+.newsletter-form--pill input[type="email"]:focus { outline: none; }
+.newsletter-form--pill button {
+  border-radius: var(--radius-pill);
+  padding: 9px 18px;
+  font-size: 0.85rem;
+  white-space: nowrap;
+}
+.footer-newsletter .newsletter-success { margin-top: 10px; text-align: right; font-size: 0.8rem; }
 
 @media (max-width: 600px) {
   .newsletter-section { padding: 40px 24px; }
-  .footer-newsletter__inner { flex-direction: column; align-items: stretch; text-align: center; }
-  .footer-newsletter .newsletter-form { max-width: none; }
+  .footer-newsletter__card { flex-direction: column; text-align: center; padding: 20px; }
+  .footer-newsletter__text { flex-direction: column; }
+  .footer-newsletter__form-wrap { width: 100%; }
+  .newsletter-form--pill {
+    flex-direction: column;
+    background: none;
+    border: none;
+    padding: 0;
+    gap: 8px;
+  }
+  .newsletter-form--pill input[type="email"] {
+    border: 1px solid rgba(255,255,255,0.15);
+    background: rgba(255,255,255,0.08);
+    border-radius: var(--radius-pill);
+    padding: 10px 16px;
+    width: 100%;
+    box-sizing: border-box;
+  }
+  .newsletter-form--pill button { width: 100%; }
   .footer-newsletter .newsletter-success { text-align: center; }
 }
 
