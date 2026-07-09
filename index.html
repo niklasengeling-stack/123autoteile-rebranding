@@ -195,7 +195,42 @@
   </div>
 </section>
 
+<section>
+  <div class="container">
+    <div class="newsletter-section">
+      <span class="kicker">Newsletter</span>
+      <h2>Keine Angebote mehr verpassen</h2>
+      <p>Aktionen, neue Services und News aus unseren Filialen — kompakt und unregelmäßig, kein Spam.</p>
+      <form class="newsletter-form" data-newsletter="home">
+        <input type="email" placeholder="deine@email.de" required aria-label="E-Mail-Adresse">
+        <button type="submit" class="btn btn-primary">Jetzt anmelden</button>
+      </form>
+      <label class="newsletter-consent">
+        <input type="checkbox" required>
+        <span>Ich bin mit dem Erhalt des Newsletters einverstanden. Die Einwilligung kann ich jederzeit widerrufen.</span>
+      </label>
+      <div class="newsletter-success"></div>
+      <p class="newsletter-note">Demo-Formular — noch keine echte Anbindung an ein Newsletter-Tool. Eure aktuelle Anmeldung erfasst zusätzlich Anrede, Name und Adresse für personalisierte Aktionen; das lässt sich hier genauso ergänzen, sobald klar ist, mit welchem Tool ihr das umsetzen wollt (z. B. CleverReach, Brevo, Mailchimp).</p>
+    </div>
+  </div>
+</section>
+
 <footer class="site-footer">
+  <div class="footer-newsletter">
+    <div class="footer-newsletter__inner">
+      <div>
+        <h4>Newsletter</h4>
+        <p>Angebote &amp; News direkt ins Postfach.</p>
+      </div>
+      <div>
+        <form class="newsletter-form" data-newsletter="footer">
+          <input type="email" placeholder="deine@email.de" required aria-label="E-Mail-Adresse">
+          <button type="submit" class="btn btn-primary">Anmelden</button>
+        </form>
+        <div class="newsletter-success"></div>
+      </div>
+    </div>
+  </div>
   <div class="footer-inner">
     <div>
       <a href="index.html" class="logo" style="margin-bottom:16px;">
@@ -243,5 +278,6 @@
 
 <script src="assets/app.js"></script>
 <script src="assets/stock-demo.js"></script>
+<script src="assets/newsletter.js"></script>
 </body>
 </html>
