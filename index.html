@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<title>123 Autoteile — Das richtige Teil. Sofort verfügbar.</title>
+<meta name="description" content="Rebranding-Prototyp für 123 Autoteile. Nicht die finale Website.">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+
+<div style="background:var(--navy);color:white;text-align:center;font-family:var(--font-head);font-weight:700;font-size:0.8rem;padding:8px 16px;letter-spacing:0.02em;">
+  Design-Prototyp zur Vorstellung des Rebrandings — kein Livesystem, Inhalte teils gekürzt/vereinfacht
+</div>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="logo">
+      <img src="assets/logo-light.svg" alt="123 Autoteile Logo">
+    </a>
+    <nav class="main-nav">
+      <a href="index.html" class="active">Home</a>
+      <a href="leistungen.html">Leistungen</a>
+      <a href="ueber-uns.html">Über uns</a>
+      <a href="kontakt.html">Standorte &amp; Kontakt</a>
+    </nav>
+    <div class="header-actions">
+      <span class="phone">0231 / 88 08 38 0</span>
+      <a href="kontakt.html" class="btn btn-primary">Jetzt anfragen</a>
+    </div>
+    <button class="mobile-toggle" aria-label="Menü öffnen" aria-expanded="false"><span></span></button>
+  </div>
+</header>
+
+<section class="hero">
+  <video class="hero-video" autoplay muted loop playsinline poster="assets/video/hero-poster.jpg">
+    <source src="assets/video/hero-bg.mp4" type="video/mp4">
+  </video>
+  <div class="hero-overlay"></div>
+  <div class="hero-inner">
+    <div>
+      <div class="eyebrow">Autoteile-Fachhandel seit 2001</div>
+      <h1>Das richtige Teil.<br>Sofort verfügbar.</h1>
+      <div class="hero-cta">
+        <a href="https://wa.me/49231880838142" class="btn" style="background:#25D366;color:white;">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="white" aria-hidden="true"><path d="M12 2C6.48 2 2 6.13 2 11.22c0 2.02.73 3.88 1.96 5.42L2.4 21.2c-.1.32.2.6.5.5l4.7-1.5A9.9 9.9 0 0 0 12 20.4c5.52 0 10-4.13 10-9.18C22 6.13 17.52 2 12 2Zm5.6 13.1c-.24.66-1.4 1.27-1.93 1.32-.5.06-1.03.24-3.5-.73-2.96-1.16-4.87-4.1-5.02-4.3-.15-.2-1.2-1.58-1.2-3.02 0-1.44.76-2.14 1.03-2.44.24-.26.53-.33.7-.33h.5c.16 0 .38-.02.58.44l.83 2c.08.2.03.36-.05.5-.1.15-.16.24-.3.4-.14.15-.3.34-.43.46-.15.14-.3.3-.13.6.17.3.76 1.26 1.63 2.03 1.13 1 2.08 1.33 2.38 1.47.3.14.47.12.65-.06l.9-1c.2-.22.4-.18.66-.1l1.86.9c.26.13.44.2.5.32.06.13.06.72-.18 1.38Z"/></svg>
+          WhatsApp-Kanal folgen
+        </a>
+        <a href="kontakt.html" class="btn btn-outline-light">Standort finden</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>22.000+</strong><span>Artikel am Lager</span></div>
+        <div><strong>3</strong><span>Standorte</span></div>
+        <div><strong>70+</strong><span>Mitarbeitende</span></div>
+        <div><strong>25</strong><span>Jahre Erfahrung</span></div>
+      </div>
+    </div>
+    <div class="hero-card" style="position:relative;" data-tool-mode="redirect">
+      <span class="demo-badge" style="position:static;display:inline-block;margin-bottom:14px;">Demo · Beispieldaten</span>
+      <h3>Ist das Teil auf Lager?</h3>
+      <p style="font-size:0.9rem;margin-bottom:16px;">Artikelnummer eingeben — die ausführliche Verfügbarkeit mit allen Filtern siehst du auf der Leistungen-Seite.</p>
+      <div class="form-field">
+        <label for="stock-artnr">Artikelnummer</label>
+        <div style="display:flex;gap:8px;">
+          <input id="stock-artnr" type="text" placeholder="z. B. 0 986 424 815" style="flex:1;min-width:0;">
+          <button class="btn btn-primary" id="stock-check-btn" type="button">Verfügbarkeit prüfen</button>
+        </div>
+      </div>
+      <a href="leistungen.html#verfuegbarkeit" id="stock-more-filters" class="btn btn-secondary" style="width:100%;margin-top:14px;">Mehr Filter (Standort, Kategorie)</a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="section-head">
+      <span class="kicker">Leistungen</span>
+      <h2>Was wir für dich tun können</h2>
+      <p>Vom Ersatzteil bis zum Spezialwerkzeug — vier Wege, schnell an das zu kommen, was deine Werkstatt oder dein Auto braucht.</p>
+    </div>
+    <div class="grid grid-4">
+      <div class="card">
+        <div class="icon-badge">1</div>
+        <h3>Lieferservice</h3>
+        <p>Eigener Fuhrpark, feste Touren Mo–Sa, inklusive Nachttour für den frühen Werkstattstart.</p>
+        <a class="card-link" href="leistungen.html#lieferservice">Mehr erfahren →</a>
+      </div>
+      <div class="card">
+        <div class="icon-badge">2</div>
+        <h3>Abholservice</h3>
+        <p>60 Std. Öffnungszeit pro Woche, 22.000+ Teile am Lager — für Werkstatt, Autohaus und Privatkunden.</p>
+        <a class="card-link" href="leistungen.html#abholservice">Mehr erfahren →</a>
+      </div>
+      <div class="card">
+        <div class="icon-badge">3</div>
+        <h3>Werkzeugverleih</h3>
+        <p>Spezialwerkzeug mieten statt kaufen: Achslager-, Injektor- und Motoreinstellwerkzeug u.v.m.</p>
+        <a class="card-link" href="leistungen.html#werkzeugverleih">Mehr erfahren →</a>
+      </div>
+      <div class="card">
+        <div class="icon-badge">4</div>
+        <h3>Online-Katalog</h3>
+        <p>CAR Next Teilekatalog mit 2,7 Mio. Ersatzteilen und Live-Verfügbarkeit aus unseren Lägern.</p>
+        <a class="card-link" href="leistungen.html#online-katalog">Mehr erfahren →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section-soft">
+  <div class="container">
+    <div class="section-head">
+      <span class="kicker">Warum 123 Autoteile</span>
+      <h2>Dort, wo Profis einkaufen</h2>
+    </div>
+    <div class="grid grid-3">
+      <div class="card">
+        <h3>OE-Qualität</h3>
+        <p>Erstausrüster- und geprüfte Alternativmarken wie Bosch, febi bilstein, TRW, LuK, Brembo und viele mehr.</p>
+      </div>
+      <div class="card">
+        <h3>Faire Preise</h3>
+        <p>Als Teil des CAR-Einkaufsverbunds handeln wir starke Konditionen aus — und geben sie an dich weiter.</p>
+      </div>
+      <div class="card">
+        <h3>Persönliche Beratung</h3>
+        <p>Erfahrenes Team am Telefon, an der Theke und im Außendienst — seit über 25 Jahren am Standort Dortmund.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="section-head">
+      <span class="kicker">Standorte</span>
+      <h2>In deiner Nähe</h2>
+    </div>
+    <div class="grid grid-3">
+      <div class="card">
+        <span class="loc-card-tag" style="display:inline-block;background:#FFF1E6;color:var(--orange-deep);font-family:var(--font-head);font-weight:700;font-size:0.72rem;text-transform:uppercase;letter-spacing:0.06em;padding:5px 12px;border-radius:999px;margin-bottom:14px;">Hauptstandort</span>
+        <h3>Dortmund</h3>
+        <p><a class="address-link" href="https://www.google.com/maps/search/?api=1&query=Immermannstra%C3%9Fe+29%2C+44147+Dortmund" target="_blank" rel="noopener">Immermannstraße 29, 44147 Dortmund</a><br>Mo–Fr 8–19 Uhr · Sa 8–15 Uhr</p>
+      </div>
+      <div class="card">
+        <span style="display:inline-block;background:#FFF1E6;color:var(--orange-deep);font-family:var(--font-head);font-weight:700;font-size:0.72rem;text-transform:uppercase;letter-spacing:0.06em;padding:5px 12px;border-radius:999px;margin-bottom:14px;">Filiale</span>
+        <h3>Dortmund-Barop</h3>
+        <p><a class="address-link" href="https://www.google.com/maps/search/?api=1&query=Stockumerstra%C3%9Fe+244%2C+44225+Dortmund" target="_blank" rel="noopener">Stockumerstraße 244, 44225 Dortmund</a><br>Mo–Fr 8:30–18 Uhr · Sa 8:30–12 Uhr</p>
+      </div>
+      <div class="card">
+        <span style="display:inline-block;background:#FFF1E6;color:var(--orange-deep);font-family:var(--font-head);font-weight:700;font-size:0.72rem;text-transform:uppercase;letter-spacing:0.06em;padding:5px 12px;border-radius:999px;margin-bottom:14px;">Filiale</span>
+        <h3>Dülmen</h3>
+        <p><a class="address-link" href="https://www.google.com/maps/search/?api=1&query=Linnertstra%C3%9Fe+11a%2C+48249+D%C3%BClmen" target="_blank" rel="noopener">Linnertstraße 11a, 48249 Dülmen</a><br>Mo–Fr 8–18:30 Uhr · Sa 8–14 Uhr</p>
+      </div>
+    </div>
+    <div style="text-align:center;margin-top:36px;">
+      <a href="kontakt.html" class="btn btn-secondary">Alle Standorte &amp; Karten ansehen</a>
+    </div>
+  </div>
+</section>
+
+<section class="section-soft">
+  <div class="container">
+    <div class="section-head" style="margin-bottom:32px;">
+      <span class="kicker">Marken, denen wir vertrauen</span>
+    </div>
+    <div class="partner-strip">
+      <span class="partner-chip">Bosch</span>
+      <span class="partner-chip">Continental</span>
+      <span class="partner-chip">SONAX</span>
+      <span class="partner-chip">febi bilstein</span>
+      <span class="partner-chip">TRW</span>
+      <span class="partner-chip">LuK</span>
+      <span class="partner-chip">Brembo</span>
+      <span class="partner-chip">VARTA</span>
+      <span class="partner-chip">SACHS</span>
+      <span class="partner-chip">HELLA</span>
+      <span class="partner-chip">+ 60 weitere</span>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="cta-banner">
+      <div>
+        <h2>Bereit für dein nächstes Teil?</h2>
+        <p>Ruf an oder schau direkt in einer unserer Filialen vorbei. Für Angebote &amp; News: folge unserem WhatsApp-Kanal.</p>
+      </div>
+      <div style="display:flex;gap:16px;flex-wrap:wrap;">
+        <a href="tel:+4923188083800" class="btn btn-primary">Anrufen</a>
+        <a href="https://wa.me/49231880838142" class="btn btn-outline-light">WhatsApp-Kanal folgen</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <a href="index.html" class="logo" style="margin-bottom:16px;">
+        <img src="assets/logo-dark.svg" alt="123 Autoteile Logo">
+      </a>
+      <p style="max-width:32ch;">Immermannstraße 29, 44147 Dortmund<br>0231 / 88 08 38 0</p>
+    </div>
+    <div>
+      <h4>Navigation</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="leistungen.html">Leistungen</a></li>
+        <li><a href="ueber-uns.html">Über uns</a></li>
+        <li><a href="kontakt.html">Standorte &amp; Kontakt</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Leistungen</h4>
+      <ul>
+        <li><a href="leistungen.html#lieferservice">Lieferservice</a></li>
+        <li><a href="leistungen.html#abholservice">Abholservice</a></li>
+        <li><a href="leistungen.html#werkzeugverleih">Werkzeugverleih</a></li>
+        <li><a href="leistungen.html#online-katalog">Online-Katalog</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Öffnungszeiten (Dortmund)</h4>
+      <ul>
+        <li>Mo–Fr: 8:00–19:00 Uhr</li>
+        <li>Sa: 8:00–15:00 Uhr</li>
+        <li>So: geschlossen</li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 1/2/3 Autoteile GmbH &amp; Co. KG</span>
+    <span>Impressum · Datenschutz · AGB</span>
+  </div>
+</footer>
+
+<a class="whatsapp-float" href="https://wa.me/49231880838142" target="_blank" rel="noopener" aria-label="WhatsApp-Kanal folgen">
+  <span class="wa-label">WhatsApp-Kanal folgen</span>
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.48 2 2 6.13 2 11.22c0 2.02.73 3.88 1.96 5.42L2.4 21.2c-.1.32.2.6.5.5l4.7-1.5A9.9 9.9 0 0 0 12 20.4c5.52 0 10-4.13 10-9.18C22 6.13 17.52 2 12 2Zm5.6 13.1c-.24.66-1.4 1.27-1.93 1.32-.5.06-1.03.24-3.5-.73-2.96-1.16-4.87-4.1-5.02-4.3-.15-.2-1.2-1.58-1.2-3.02 0-1.44.76-2.14 1.03-2.44.24-.26.53-.33.7-.33h.5c.16 0 .38-.02.58.44l.83 2c.08.2.03.36-.05.5-.1.15-.16.24-.3.4-.14.15-.3.34-.43.46-.15.14-.3.3-.13.6.17.3.76 1.26 1.63 2.03 1.13 1 2.08 1.33 2.38 1.47.3.14.47.12.65-.06l.9-1c.2-.22.4-.18.66-.1l1.86.9c.26.13.44.2.5.32.06.13.06.72-.18 1.38Z"/></svg>
+</a>
+
+<script src="assets/app.js"></script>
+<script src="assets/stock-demo.js"></script>
+</body>
+</html>
